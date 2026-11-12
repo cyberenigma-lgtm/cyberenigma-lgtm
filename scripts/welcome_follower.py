@@ -3,6 +3,7 @@
 """
 🤖 NOXFERION FOLLOWER WELCOME BOT (BILINGUAL ES / EN)
 Automatically detects new followers of cyberenigma-lgtm and thanks them in README.md.
+Includes automatic pagination to support unlimited followers (> 100).
 """
 
 import json
@@ -12,32 +13,47 @@ import urllib.request
 from pathlib import Path
 
 USERNAME = "cyberenigma-lgtm"
-API_URL = f"https://api.github.com/users/{USERNAME}/followers?per_page=100"
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 DATA_FILE = REPO_DIR / "followers.json"
 README_FILE = REPO_DIR / "README.md"
 
 def get_followers():
-    try:
-        headers = {"User-Agent": "GitHub-Action-Follower-Bot"}
-        token = os.environ.get("GITHUB_TOKEN")
-        if token:
-            headers["Authorization"] = f"token {token}"
+    all_followers = []
+    page = 1
+    headers = {"User-Agent": "GitHub-Action-Follower-Bot"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"token {token}"
+        
+    while True:
+        url = f"https://api.github.com/users/{USERNAME}/followers?per_page=100&page={page}"
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req) as response:
+                data = json.loads(response.read().decode("utf-8"))
+                if not data or not isinstance(data, list):
+                    break
+                page_followers = [user["login"] for user in data if isinstance(user, dict) and "login" in user]
+                if not page_followers:
+                    break
+                all_followers.extend(page_followers)
+                if len(data) < 100:
+                    break
+                page += 1
+        except Exception as e:
+            print(f"Error al obtener seguidores de la API (página {page}): {e}")
+            break
             
-        req = urllib.request.Request(API_URL, headers=headers)
-        with urllib.request.urlopen(req) as response:
-            data = json.loads(response.read().decode("utf-8"))
-            return [user["login"] for user in data if isinstance(user, dict) and "login" in user]
-    except Exception as e:
-        print(f"Error al obtener seguidores de la API: {e}")
-        return []
+    return all_followers
 
 def main():
     current_followers = get_followers()
     if not current_followers:
         print("No se pudieron obtener seguidores o la lista está vacía.")
         return
+
+    print(f"Total seguidores obtenidos: {len(current_followers)}")
 
     # Cargar lista anterior si existe
     if DATA_FILE.exists():

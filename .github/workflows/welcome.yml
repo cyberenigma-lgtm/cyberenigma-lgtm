@@ -32,3 +32,4 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add README.md followers.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "🤖 [Bot] Gracias por seguirme / Welcome latest follower" && git push)
+
