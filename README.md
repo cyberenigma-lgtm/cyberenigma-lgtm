@@ -36,8 +36,8 @@
 <!-- START_FOLLOWER -->
 <div align="center">
 
-> <img src="https://github.com/samiulcse1.png?size=64" width="32" height="32" style="border-radius: 50%; vertical-align: middle;"/> 🇪🇸 **¡Gracias por seguirme, [@samiulcse1](https://github.com/samiulcse1)!** 🤝<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🇬🇧 **Thank you for following me, [@samiulcse1](https://github.com/samiulcse1)!** 🤝
+> <img src="https://github.com/sametceng.png?size=64" width="32" height="32" style="border-radius: 50%; vertical-align: middle;"/> 🇪🇸 **¡Gracias por seguirme, [@sametceng](https://github.com/sametceng)!** 🤝<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🇬🇧 **Thank you for following me, [@sametceng](https://github.com/sametceng)!** 🤝
 
 </div>
 <!-- END_FOLLOWER -->
