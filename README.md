@@ -35,8 +35,8 @@
 <!-- START_FOLLOWER -->
 <div align="center">
 
-> <img src="https://github.com/sametceng.png?size=64" width="32" height="32" style="border-radius: 50%; vertical-align: middle;"/> 🇪🇸 **¡Gracias por seguirme, [@sametceng](https://github.com/sametceng)!** 🤝<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🇬🇧 **Thank you for following me, [@sametceng](https://github.com/sametceng)!** 🤝
+> <img src="https://github.com/standardgalactic.png?size=64" width="32" height="32" style="border-radius: 50%; vertical-align: middle;"/> 🇪🇸 **¡Gracias por seguirme, [@standardgalactic](https://github.com/standardgalactic)!** 🤝<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🇬🇧 **Thank you for following me, [@standardgalactic](https://github.com/standardgalactic)!** 🤝
 
 </div>
 <!-- END_FOLLOWER -->
