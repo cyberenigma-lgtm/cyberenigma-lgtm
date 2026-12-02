@@ -20,9 +20,8 @@
   [![Architecture](https://img.shields.io/badge/Arch-x86__64_Long_Mode-1A365D?style=flat-square&logo=linux&logoColor=white)](https://github.com/cyberenigma-lgtm)
   [![Execution](https://img.shields.io/badge/Execution-Zero_Host_Runtime-1B5E20?style=flat-square&logo=target&logoColor=white)](https://github.com/cyberenigma-lgtm)
   [![Interactive CV](https://img.shields.io/badge/Curriculum-Live_Interactive_CV-3B185F?style=flat-square&logo=html5&logoColor=white)](https://cyberenigma-lgtm.github.io/CV-Noxferion/)
-  [![Live Web Demo](https://img.shields.io/badge/Live_Demo-WebAssembly_x86__64-00E5FF?style=flat-square&logo=googlechrome&logoColor=black)](https://cyberenigma-lgtm.github.io/neuro-os-live-demo/)
-  [![GH-Bot-Radar](https://img.shields.io/badge/GH--Bot--Radar-Verified_Human_%7C_Scan_Followers-00E5FF?style=flat-square&logo=github&logoColor=white&labelColor=3b4046)](https://cyberenigma-lgtm.github.io/gh-bot-radar/?user=cyberenigma-lgtm)
-  [![GH-Bot-Radar Repo](https://img.shields.io/badge/Repo-gh--bot--radar-181717?style=flat-square&logo=github&logoColor=00E5FF)](https://github.com/cyberenigma-lgtm/gh-bot-radar)
+  [![NeuroMeter Repo](https://img.shields.io/badge/NeuroMeter-Win11_Skin_%26_3D_Cube-005f73?style=flat-square&logo=windows&logoColor=white)](https://github.com/cyberenigma-lgtm/NeuroMeter)
+  [![NeuroMeter Demo](https://img.shields.io/badge/Demo-NeuroMeter_Live-00FF88?style=flat-square&logo=githubpages&logoColor=040810)](https://cyberenigma-lgtm.github.io/NeuroMeter/)
   [![Followers](https://img.shields.io/github/followers/cyberenigma-lgtm?label=Followers&style=flat-square&logo=github&color=57D1E8&logoColor=white)](https://github.com/cyberenigma-lgtm?tab=followers)
 
   <br>
@@ -139,26 +138,22 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="60%">
 <br>
 
-### 🛰️ 5. GH-Bot-Radar: Radar Anti-Bots & Vigilancia Conductual 5 Días (UPL+ / WebAssembly)
+### 🧊 5. NeuroMeter: Windows 11 Desktop Skin, Theme Studio & 3D Cube (GPLv3)
 <p align="center">
-  <a href="https://cyberenigma-lgtm.github.io/gh-bot-radar/?user=cyberenigma-lgtm" target="_blank" title="Ver auditoría en vivo de @cyberenigma-lgtm o escanear tus seguidores">
-    <img src="assets/gh-bot-radar-cyberenigma-lgtm.svg" alt="GH-Bot-Radar Verification Card — @cyberenigma-lgtm" width="520"/>
+  <a href="https://cyberenigma-lgtm.github.io/NeuroMeter/" target="_blank" title="Abrir simulación interactiva de NeuroMeter en GitHub Pages">
+    <img src="assets/neurometer_cube.jpg" alt="NeuroMeter 3D Cube & Skydome" width="44%" style="border-radius: 12px; box-shadow: 0 8px 32px rgba(0, 240, 255, 0.35); border: 2px solid #57D1E8;"/>
+    <img src="assets/neurometer_desktop.jpg" alt="NeuroMeter Clean Desktop & NeuroBar" width="44%" style="border-radius: 12px; box-shadow: 0 8px 32px rgba(0, 240, 255, 0.35); border: 2px solid #57D1E8;"/>
   </a>
   <br><br>
-  <a href="https://cyberenigma-lgtm.github.io/gh-bot-radar/?user=cyberenigma-lgtm" target="_blank" title="Haz clic para abrir el Radar Anti-Bots en vivo en el navegador">
-    <img src="assets/banner_gh_bot_radar.jpg" alt="GH-Bot-Radar Anti-Bot & 5-Day Behavioral Engine" width="88%" style="border-radius: 12px; box-shadow: 0 8px 32px rgba(0, 229, 255, 0.45); border: 2px solid #00e5ff;"/>
+  <a href="https://github.com/cyberenigma-lgtm/NeuroMeter" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB_REPO-NEUROMETER_(GPLv3)-181717?style=for-the-badge&logo=github&logoColor=white" alt="NeuroMeter GitHub Repo"/>
   </a>
-  <br><br>
-  <a href="https://cyberenigma-lgtm.github.io/gh-bot-radar/?user=cyberenigma-lgtm" target="_blank">
-    <img src="assets/gh-bot-radar-pill.svg" alt="GH-Bot-Radar — Verified Human | Scan Followers" height="40"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/cyberenigma-lgtm/gh-bot-radar" target="_blank">
-    <img src="assets/gh-bot-radar-repo-pill.svg" alt="Repositorio Oficial GH-Bot-Radar" height="40"/>
+  <a href="https://cyberenigma-lgtm.github.io/NeuroMeter/" target="_blank">
+    <img src="https://img.shields.io/badge/▶_DEMO_EN_VIVO-GITHUB_PAGES-005f73?style=for-the-badge&logo=githubpages&logoColor=white" alt="NeuroMeter Live Demo"/>
   </a>
 </p>
 <p align="center">
-  <i>Herramienta abierta de telemetría consultiva escrita en <b>UPL+ v2.3.0 / ANSI C99</b> (<code>807 bytes</code> WASM en navegador · <code>~34 KB</code> binario nativo Win64/Linux sin dependencias). Detecta granjas de <b>follow-farming</b> evitando falsos positivos contra desarrolladores nuevos, repos privados (<code>0 repos</code>) y programadores activos, con cuarentena conductual de <b>5 días</b> (<code>localStorage</code> / <code>.db</code>) e insignia incrustable para cualquier perfil de GitHub.</i>
+  <i>Motor de personalización nativo Win32/C99 compilado con <code>uplc.exe</code> (~674.5 KB), bilingüe ES/EN: Theme Studio visual (CYBER/GLASS/GOLD + texturas), widgets Rainmeter arrastrables, Dock SmartIcons por proximidad, bandeja interactiva junto al reloj, Cubo 3D con Bóveda Celeste (<code>Ctrl + Rueda</code>) y efectos estilo Compiz sin inyectar DLLs en el sistema.</i>
 </p>
 
 </div>
@@ -285,7 +280,7 @@ graph TD
 | **NeuroCOBOL-V3.0** | Cognitive Logic Compiler | Registered / Registrada | 🟢 154 Langs Active | Safe Creative ID: `2609217054592` |
 | **Storage Engine** | GXNOX-v3.0 Micro-FS | Propietaria / Closed | 🟢 sub-20 µs Parity | Safe Creative ID: `2610197364465` |
 | **Visual Transport**| TITAN Apocalypse Engine| Commercial Protection | 🟢 240+ FPS Stable Matrix| DVTRGA-30 / Linear Framebuffer |
-| **NeuroWeb-Boot x64**| WebAssembly + MMIO Bridge| Registered / Sovereign | 🟢 Live Interactive Demo| Safe Creative ID: 2611247743117 |
+| **Desktop Shell** | **[NeuroMeter](https://github.com/cyberenigma-lgtm/NeuroMeter)** (`uplc.exe`) | Open Source (GPLv3) | 🟢 Public Release + [Live Demo](https://cyberenigma-lgtm.github.io/NeuroMeter/) | Win11 Skin · ~674.5 KB · 3D Cube & Studio |
 
 </td>
 </tr>
