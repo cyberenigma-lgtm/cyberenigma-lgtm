@@ -35,8 +35,8 @@
 <!-- START_FOLLOWER -->
 <div align="center">
 
-> <img src="https://github.com/BhagirathsinhRana378.png?size=64" width="32" height="32" style="border-radius: 50%; vertical-align: middle;"/> 🇪🇸 **¡Gracias por seguirme, [@BhagirathsinhRana378](https://github.com/BhagirathsinhRana378)!** 🤝<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🇬🇧 **Thank you for following me, [@BhagirathsinhRana378](https://github.com/BhagirathsinhRana378)!** 🤝
+> <img src="https://github.com/engrshuvodas.png?size=64" width="32" height="32" style="border-radius: 50%; vertical-align: middle;"/> 🇪🇸 **¡Gracias por seguirme, [@engrshuvodas](https://github.com/engrshuvodas)!** 🤝<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🇬🇧 **Thank you for following me, [@engrshuvodas](https://github.com/engrshuvodas)!** 🤝
 
 </div>
 <!-- END_FOLLOWER -->
